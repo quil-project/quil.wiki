@@ -1,1 +1,1 @@
-Welcome to the PiNum-Lang wiki!
+Welcome to the QUIL programming lang wiki!
